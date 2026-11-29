@@ -1,0 +1,38 @@
+.details {
+    display: flex;
+    flex-direction: row;
+    margin: 0.75rem 0;
+    justify-content: space-between;
+    align-items: baseline;
+    max-width: 25rem;
+}
+
+.details:first-child {
+    margin-top: 0;
+}
+
+.details h2 {
+    margin: 0;
+}
+
+.detail-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: flex-start;
+}
+
+.ratio-table {
+    min-width: 30rem;
+    width: auto;
+}
+
+.main-content {
+    display: grid;
+    grid-template-columns: 1fr auto;
+}
+
+.receipt-image {
+    max-height: 20rem;
+    max-width: 20rem;
+}

@@ -1,0 +1,301 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 50;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ebeef2;
+    color: #070b0d;
+    min-height: 100vh;
+}
+
+
+/* 
+   CONTAINER PRINCIPAL
+ */
+
+.container {
+    width: 92%;
+    max-width: 1400px;
+    margin: 30px auto;
+}
+
+
+/* 
+   CABEÇALHO
+*/
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 25px;
+}
+
+.header h1 {
+    font-size: 30px;
+    color: #06090a;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #1b5dc0;
+    font-size: 20px;
+}
+
+
+/* 
+   CARD DA TABELA
+*/
+
+.card {
+    background-color: rgb(254, 254, 254);
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    overflow: hidden;
+}
+
+.card-header {
+    padding: 25px;
+    border-bottom: 1px solid #e9eef2;
+}
+
+.card-header h2 {
+    font-size: 20px;
+    margin-bottom: 6px;
+    color: #37474f;
+}
+
+.card-header p {
+    font-size: 14px;
+    color: #78909c;
+}
+
+
+/* 
+   TABELA
+*/
+
+.table-container {
+    width: 95%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1000px;
+}
+
+thead {
+    background-color: #dae4e8;
+}
+
+th {
+    text-align: left;
+    padding: 16px;
+    font-size: 13px;
+    color: #546e7a;
+    font-weight: 600;
+}
+
+td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #edf0f2;
+    vertical-align: middle;
+}
+
+tbody tr {
+    transition: 0.2s;
+}
+
+tbody tr:hover {
+    background-color: #fafcfd;
+}
+
+
+/* 
+   CAMPOS EDITÁVEIS
+*/
+
+.campo {
+    width: 100%;
+    border: 1px solid transparent;
+    background-color: transparent;
+    padding: 9px 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #37474f;
+    outline: none;
+}
+
+.campo:hover {
+    border-color: #d5dde2;
+    background-color: white;
+}
+
+.campo:focus {
+    border-color: #78909c;
+    background-color: white;
+    box-shadow: 0 0 0 2px rgba(120, 144, 156, 0.12);
+}
+
+.valor {
+    font-weight: 600;
+    min-width: 110px;
+}
+
+.data {
+    cursor: pointer;
+}
+
+
+/* 
+   CHECKBOX / STATUS
+*/
+
+.status {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.status input {
+    display: none;
+}
+
+.checkmark {
+    width: 21px;
+    height: 21px;
+    border: 2px solid #b0bec5;
+    border-radius: 5px;
+    display: inline-block;
+    position: relative;
+    transition: 0.2s;
+}
+
+.status-text {
+    font-size: 13px;
+    color: #78909c;
+}
+
+
+/* Quando estiver marcado */
+
+.status input:checked + .checkmark {
+    background-color: #607d8b;
+    border-color: #607d8b;
+}
+
+.status input:checked + .checkmark::after {
+    content: "✓";
+    color: white;
+    position: absolute;
+    font-size: 14px;
+    left: 3px;
+    top: -1px;
+}
+
+.status input:checked ~ .status-text {
+    color: #455a64;
+    font-weight: 600;
+}
+
+
+/* 
+   BOTÃO
+ */
+
+.acoes {
+    padding: 20px 25px;
+    display: flex;
+    justify-content: flex-end;
+    border-top: 1px solid #edf0f2;
+}
+
+.btn-salvar {
+    background-color: #455a64;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-salvar:hover {
+    background-color: #37474f;
+    transform: translateY(-1px);
+}
+
+.btn-salvar:active {
+    transform: translateY(0);
+}
+
+
+/* 
+   RODAPÉ
+ */
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #90a4ae;
+    font-size: 13px;
+}
+
+
+/* 
+   RESPONSIVIDADE
+*/
+
+@media (max-width: 900px) {
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .resumo {
+        width: 100%;
+    }
+
+    .resumo-item {
+        flex: 1;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .resumo {
+        flex-direction: column;
+    }
+
+    .resumo-item {
+        width: 100%;
+    }
+
+    .card-header {
+        padding: 20px;
+    }
+}

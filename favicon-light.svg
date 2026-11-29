@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="blueGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="white"/>
+      <stop offset="1" stop-color="#c4d1ee"/>
+    </linearGradient>
+    <linearGradient id="greenGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+    <filter id="dropShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <g filter="url(#dropShadow)" transform="matrix(1.431579, 0, 0, 1.431579, -138.754763, -89.696863)" style="">
+    <path d="M 256,256 L 256,106 A 150,150 0 0,0 126,331 Z" fill="url(#blueGradient)" opacity="0.9"/>
+    <path d="M 256,256 L 126,331 A 150,150 0 0,0 386,331 Z" fill="url(#blueGradient)" opacity="0.75"/>
+    <path d="M 278.874 242.962 L 420.301 322.242 C 483.111 216.536 404.599 84.404 278.978 84.404 C 278.944 84.404 278.908 84.404 278.874 84.404 L 278.874 242.962 Z" fill="url(#greenGradient)" style=""/>
+    <line x1="256" y1="256" x2="256" y2="106" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/>
+    <line x1="256" y1="256" x2="126" y2="331" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/>
+    <line x1="256" y1="256" x2="386" y2="331" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="256" cy="256" r="14" fill="#2563EB"/>
+    <circle cx="256" cy="256" r="7" fill="#c4d1ee"/>
+    <circle cx="256" cy="106" r="10" fill="#2563EB"/>
+    <circle cx="126" cy="331" r="10" fill="#2563EB"/>
+    <circle cx="385.541" cy="333.237" r="12" fill="#10B981" stroke="#2563EB" stroke-width="4"/>
+  </g>
+</svg>

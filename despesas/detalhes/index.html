@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JustaParte | Detalhes da Despesa</title>
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/fonts/fontawesome/css/all.css">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="/js/app.js"></script>
+    <script type="module" src="script.js"></script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+
+<body>
+    <site-layout
+        breadcrumbs='[{"label":"Início", "url":"/"}, {"label":"Despesas", "url":"/despesas"}, {"label":"Detalhes da Despesa", "url":"/despesas/detalhes"}]'
+        pagename="Detalhes da Despesa">
+        <div slot="main" class="main-content">
+            <div class="fieldset">
+                <div class="details">
+                    <div class="title">
+                        <h2 class="titulo-cell"></h2>
+                        <p class="subtitle"><strong class="valor-cell"></strong></p>
+                    </div>
+                    <div>
+                        <div class="pill large if-pago">Pago</div>
+                        <div class="pill warning large if-not-pago">Não Pago</div>
+                    </div>
+                </div>
+                <div class="if-fechado details">
+                    <p><strong>Fechamento:</strong> <span class="fechamento-data-cell"></span><br />
+                        Após fechada, a despesa não pode mais ser editada.</p>
+                </div>
+                <div class="if-not-fechado">
+                    <a class="button edit-button-href">Editar Despesa</a>
+                </div>
+                <div class="details">
+                    <div><strong>Pagador:</strong> <span class="pagador-nome-cell"></span> (<span
+                            class="valor-cell"></span>)</div>
+                </div>
+                <div class="details">
+                    <div class="detail-cell">
+                        <strong>Categoria:</strong>
+                        <div class="category-cell"></div>
+                    </div>
+                    <div class="detail-cell">
+                        <strong>Data:</strong>
+                        <div><i class="fa fa-regular fa-calendar"></i> <span class="data-cell"></span></div>
+                    </div>
+                    <!-- <div class="detail-cell">
+                        <strong>Tipo de Despesa:</strong>
+                        <div class="pill warning">Única</div>
+                    </div> -->
+                </div>
+                <div class="details">
+                    <p><strong>Descrição:</strong> <span class="descricao-cell"></span></p>
+                </div>
+
+                <table class="ratio-table">
+                    <colgroup>
+                        <col style="width:auto;"><!-- Membro -->
+                        <col style="width:8rem;"><!-- Valor Rateado -->
+                        <col style="width:8rem;"><!-- Valor Pago -->
+                    </colgroup>
+                    <thead>
+                        <tr>
+                            <th>Membro</th>
+                            <th class="align-right">Valor Rateado</th>
+                            <th class="align-center">Valor Pago</th>
+                        </tr>
+                    </thead>
+                    <tbody id="despesas-table-body">
+                    </tbody>
+                </table>
+
+            </div>
+            <div class="fieldset if-comprovante">
+                <div class="title">
+                    <h3>Comprovante de Pagamento</h3>
+                </div>
+                <img class="receipt-image" src="" alt="">
+            </div>
+        </div>
+
+    </site-layout>
+</body>
+
+</html>

@@ -1,0 +1,16 @@
+.top-row {
+    display: flex;
+    flex-direction: row;
+}
+
+.participante-a-pagar td.status-participante {
+    color: var(--color-accent-500);
+}
+
+.participante-a-receber td.status-participante {
+    color: var(--color-secondary-500);
+}
+
+.participante-em-dia td.status-participante {
+    color: var(--color-gray-500);
+}

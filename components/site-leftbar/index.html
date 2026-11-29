@@ -1,0 +1,35 @@
+<div class="leftbar">
+  <button class="toggletray small"><i class="fa fa-times"></i></button>
+  <div class="logo">
+    <img src="/favicon-light.svg" /><strong>JustaParte</strong>
+  </div>
+  <nav class="main-menu custom-scrollbar">
+    <a href="/"><i class="fa fa-house"></i> Início</a>
+    <a href="/pessoas/"><i class="fa fa-address-book"></i> Pessoas</a>
+    <a href="/despesas/"><i class="fa fa-file-invoice-dollar"></i> Despesas</a>
+    <a href="/pagamentos/"><i class="fa fa-money-bill-transfer"></i> Pagamentos</a>
+    <a href="/fechamentos/"><i class="fa fa-calculator"></i> Fechamentos</a>
+    <!-- <a href="#"><i class="fa fa-chalkboard"></i> Quadro Branco</a>
+    <a href="#"><i class="fa fa-receipt"></i> Comprovantes</a> -->
+  </nav>
+  <div class="group-menu">
+    <a class="button group-button" href="/pendencias/">
+      <i class="fa fa-bell"></i>
+      Pendências <div id="pendencias-count" class="pill small"></div>
+    </a>
+    <button id="popup-button" class="group-button" type="button" aria-haspopup="true" aria-expanded="false"
+      aria-controls="bottom-menu">
+      <i class="fa fa-user"></i>
+      <span class="username"></span>
+    </button>
+    <nav class="bottom-menu custom-scrollbar" id="bottom-menu" hidden>
+      <div class="user-info">
+        Usuário: <b class="username"></b><br />
+        Grupo: <b class="group-name"></b>
+      </div>
+      <a href="/auth/group-select/"><i class="fa fa-left-right"></i> Alternar Grupo</a>
+      <!-- <a href="#"><i class="fa fa-cog"></i> Configurações</a> -->
+      <a id="logout-link" href="#"><i class="fa fa-sign-out-alt"></i> Sair</a>
+    </nav>
+  </div>
+</div>

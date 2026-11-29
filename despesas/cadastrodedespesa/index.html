@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JustaParte | Cadastro</title>
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/fonts/fontawesome/css/all.css">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="/js/app.js"></script>
+    <script type="module" src="script.js"></script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+
+<body>
+    <site-layout
+        breadcrumbs='[{"label":"Início", "url":"/"}, { "label": "Despesas", "url": "/despesas/" }, {"label":"Cadastro", "url":"/despesas/cadastrodedespesa/"}]'
+        pagename="Cadastro de Despesas">
+        <div slot="main" class="main-content">
+            <!--Inicio de onde editar a pagina-->
+
+            <div class="titulo-box"></div>
+
+            <form class="form-grid" id="cadastro-form"><!-- Formulário-->
+                <div>
+                    <label for="pagador-select">Responsável:</label>
+                    <select id="pagador-select" name="pagador">
+                    </select>
+                </div>
+                <div><label for="titulo">Titulo:</label> <input id="titulo" type="text" name="titulo" /></div>
+
+                <div>
+                    <label for="categoria-select">Categoria:</label>
+                    <select id="categoria-select" name="categoria">
+                    </select>
+                </div>
+
+                <div><label for="valor-input">Valor:</label> <input id="valor-input" type="text" name="valor"
+                        class="trigger-update-rateio" /></div>
+
+                <div><label for="data-input">Data:</label> <input id="data-input" type="date" name="data" /></div>
+
+
+                <!-- <div><label for="frequencia">Frequência:</label> <select id="Tipo de frequencia" name="frequencia">
+                        <option>Selecione a frequência</option>
+                        <option>Única</option>
+                        <option>Mensal</option>
+                        <option>Trimestral</option>
+                        <option>Anual</option>
+                    </select>
+                </div>
+
+                <div><label for="data inicial">Data inicial:</label> <input type="date" name="data inicial" /></div>
+
+                <div><label for="data final">Data final: </label> <input type="date" name="data final" /></div> -->
+
+
+                <div><label for="descricao-textarea">Descrição:</label> <textarea id="descricao-textarea" type="text"
+                        name="descricao"></textarea></div>
+
+                <div class="section-subgrid">
+                    <div style="grid-column-start: 1;">
+                        <label>
+                            <input type="checkbox" name="pago" checked /> Esta despesa está paga
+                        </label>
+                    </div>
+
+                    <div style="grid-column: span 2">
+                        <label for="comprovante-input">Comprovante:</label>
+                        <app-image-input name="comprovante" id="comprovante-input"
+                            style="max-width: 400px;"></app-image-input>
+                    </div>
+
+                    <div class="trigger-update-rateio">
+                        <p>Tipo de rateio:</p>
+                        <p>
+                            <label><input type="radio" name="tiporateio" id="" value="IGUALITARIO" checked>
+                                Igualitário</label>
+                            <label><input type="radio" name="tiporateio" id="" value="PROPORCIONAL">
+                                Proporcional</label>
+                            <label><input type="radio" name="tiporateio" id="" value="PERSONALIZADO">
+                                Personalizado</label>
+                        </p>
+                    </div>
+                </div>
+
+                <p class="span-2">Participantes :</p>
+                <div class="contents trigger-update-rateio" id="participantes-checkboxes">
+                </div>
+
+                <table class="span-2 trigger-update-rateio">
+                    <colgroup>
+                        <col />
+                        <col style="width: 0.1%" />
+                        <col style="width: 0.1%" />
+                    </colgroup>
+                    <thead>
+                        <tr><!-- Cabeçalho -->
+                            <th>Participantes</th>
+                            <th class="rateio-proporcao">Proporção</th>
+                            <th>Valor Rateado</th>
+                        </tr>
+                    </thead>
+                    <tbody id="rateio-list">
+
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th class="rateio-proporcao"></th>
+                            <th class="align-right">Total:</th>
+                            <th class="rateio-valor-total-cell align-right"></th>
+                        </tr>
+                    </tfoot>
+                </table>
+                <p style="grid-column-start: 1"><input type="submit" value="Salvar"></p>
+
+
+            </form>
+
+
+        </div><!--Final de onde editar a pagina-->
+
+        </div>
+
+    </site-layout>
+
+</body>
+
+</html>

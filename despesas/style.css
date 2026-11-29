@@ -1,0 +1,118 @@
+.pessoas-rateio div {
+    border-width: 2px;
+    border-style: solid;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    outline: white 1px solid;
+    margin-right: -5px;
+    user-select: none;
+}
+
+.user-color-1 {
+    border-color: var(--user-color-1);
+    background-color: color-mix(in srgb, var(--user-color-1) 50%, white 50%);
+}
+
+.user-color-2 {
+    border-color: var(--user-color-2);
+    background-color: color-mix(in srgb, var(--user-color-2) 50%, white 50%);
+}
+
+.user-color-3 {
+    border-color: var(--user-color-3);
+    background-color: color-mix(in srgb, var(--user-color-3) 50%, white 50%);
+}
+
+.user-color-4 {
+    border-color: var(--user-color-4);
+    background-color: color-mix(in srgb, var(--user-color-4) 50%, white 50%);
+}
+
+.user-color-5 {
+    border-color: var(--user-color-5);
+    background-color: color-mix(in srgb, var(--user-color-5) 50%, white 50%);
+}
+
+.user-color-6 {
+    border-color: var(--user-color-6);
+    background-color: color-mix(in srgb, var(--user-color-6) 50%, white 50%);
+}
+
+.user-color-7 {
+    border-color: var(--user-color-7);
+    background-color: color-mix(in srgb, var(--user-color-7) 50%, white 50%);
+}
+
+.user-color-8 {
+    border-color: var(--user-color-8);
+    background-color: color-mix(in srgb, var(--user-color-8) 50%, white 50%);
+}
+
+.user-color-9 {
+    border-color: var(--user-color-9);
+    background-color: color-mix(in srgb, var(--user-color-9) 50%, white 50%);
+}
+
+.user-color-10 {
+    border-color: var(--user-color-10);
+    background-color: color-mix(in srgb, var(--user-color-10) 50%, white 50%);
+}
+
+.user-color-11 {
+    border-color: var(--user-color-11);
+    background-color: color-mix(in srgb, var(--user-color-11) 50%, white 50%);
+}
+
+.user-color-12 {
+    border-color: var(--user-color-12);
+    background-color: color-mix(in srgb, var(--user-color-12) 50%, white 50%);
+}
+
+.user-color-13 {
+    border-color: var(--user-color-13);
+    background-color: color-mix(in srgb, var(--user-color-13) 50%, white 50%);
+}
+
+.user-color-14 {
+    border-color: var(--user-color-14);
+    background-color: color-mix(in srgb, var(--user-color-14) 50%, white 50%);
+}
+
+.user-color-15 {
+    border-color: var(--user-color-15);
+    background-color: color-mix(in srgb, var(--user-color-15) 50%, white 50%);
+}
+
+.user-color-16 {
+    border-color: var(--user-color-16);
+    background-color: color-mix(in srgb, var(--user-color-16) 50%, white 50%);
+}
+
+.user-color-17 {
+    border-color: var(--user-color-17);
+    background-color: color-mix(in srgb, var(--user-color-17) 50%, white 50%);
+}
+
+.user-color-18 {
+    border-color: var(--user-color-18);
+    background-color: color-mix(in srgb, var(--user-color-18) 50%, white 50%);
+}
+
+.user-color-19 {
+    border-color: var(--user-color-19);
+    background-color: color-mix(in srgb, var(--user-color-19) 50%, white 50%);
+}
+
+.user-color-20 {
+    border-color: var(--user-color-20);
+    background-color: color-mix(in srgb, var(--user-color-20) 50%, white 50%);
+}
+
+.user-color-gray {
+    border-color: var(--color-gray-500);
+    background-color: color-mix(in srgb, var(--color-gray-500) 50%, white 50%);
+}

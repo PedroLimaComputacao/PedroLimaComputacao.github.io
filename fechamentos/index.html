@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JustaParte | Fechamentos</title>
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/fonts/fontawesome/css/all.css">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="/js/app.js"></script>
+    <script type="module" src="script.js"></script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+
+<body>
+    <site-layout
+        breadcrumbs='[{"label":"Início", "url":"/"}, {"label":"Fechamentos", "url":"/fechamentos"}]'
+        pagename="Fechamentos">
+        <div slot="main" class="main-content">
+            <div class="top-row">
+                <a id="btn-novo-fechamento" class="button" href="novo"><i class="fa fa-plus"></i> Novo Fechamento</a>
+            </div>
+
+            <div id="no-data" class="hidden">
+                <p>Nenhum fechamento foi realizado ainda.</p>
+            </div>
+
+            <table id="yes-data">
+                <thead>
+                    <th>Data do Fechamento</th>
+                    <th class="align-right">Qt. Despesas Inclusas</th>
+                    <th class="align-right">Qt. Pagamentos Inclusos</th>
+                    <th>Situação dos Acertos</th>
+                    <th>Ações</th>
+                </thead>
+                <tbody id="lista-fechamentos">
+                    
+                </tbody>
+            </table>
+        </div>
+
+    </site-layout>
+</body>
+
+</html>

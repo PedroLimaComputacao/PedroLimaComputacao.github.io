@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JustaParte | Login</title>
+  <!-- Vinculação do arquivo CSS externo -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script type="module" src="script.js" defer></script>
+  
+</head>
+<body>
+
+  <div class="login-container">
+    
+    <div class="avatar-box">
+      <svg class="avatar-icon" viewBox="0 0 24 24">
+        <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+      </svg>
+      <span>Login</span>
+    </div>
+
+    <form class="login-form" id="login-form">
+      
+      <div class="form-group">
+        <label for="email">E-mail</label>
+        <input type="text" name="email" id="email" value="" placeholder="Digite seu e-mail">
+      </div>
+
+      <div class="form-group">
+        <label for="senha">Senha</label>
+        <input type="password" name="senha" id="senha" value="" placeholder="Digite sua senha">
+      </div>
+
+      <div class="form-options">
+        <label class="checkbox-label">
+          <input type="checkbox" name="rememberme">
+          Lembrar usuário
+        </label>
+        <a href="#" class="forgot-password">Esqueceu a senha ?</a>
+      </div>
+
+      <button type="submit" class="btn-submit">ENTRAR</button>
+
+      <p class="signup-text">
+        Não tem uma conta ? <a href="/auth/criar-conta">Inscrever se</a>
+      </p>
+
+    </form>
+
+  </div>
+
+</body>
+</html>

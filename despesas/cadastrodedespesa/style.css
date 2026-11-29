@@ -1,0 +1,37 @@
+.form-grid {
+    --grid-gap: 1rem 1.5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--grid-gap);
+}
+
+.form-grid div:not(.contents, .section-subgrid) {
+    display: flex;
+    flex-direction: column
+}
+
+.span-2 {
+    grid-column: span 2
+}
+
+.section-subgrid {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-row: span 2;
+    grid-template-columns: subgrid;
+    grid-template-rows: auto 1fr;
+    align-items: start;
+    gap: var(--grid-gap);
+}
+
+#comprovante-viewer {
+    border: var(--color-border) 1px solid;
+    justify-self: stretch;
+    align-self: stretch;
+    background-color: rgb(0 0 0 / 0.05);
+}
+
+#comprovante-viewer img {
+    max-height: 300px;
+    max-width: 100%;
+}

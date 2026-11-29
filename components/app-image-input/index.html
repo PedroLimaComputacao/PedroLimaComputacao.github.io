@@ -1,0 +1,40 @@
+<div class="image-input" part="container">
+  <input
+    type="file"
+    id="file-input"
+    class="file-input"
+    accept="image/*"
+    hidden
+    aria-hidden="true"
+    tabindex="-1"
+  />
+
+  <div class="preview-area is-empty" part="preview">
+    <div class="placeholder">
+      <i class="fa fa-image placeholder-icon" aria-hidden="true"></i>
+      <span class="placeholder-text">Nenhuma imagem selecionada</span>
+    </div>
+    <img class="preview-image" alt="" hidden />
+  </div>
+
+  <div class="file-info" hidden>
+    <span class="file-name"></span>
+  </div>
+
+  <div class="error-message" role="alert" hidden></div>
+
+  <div class="actions" part="actions">
+    <button type="button" class="btn-add">
+      <i class="fa fa-plus" aria-hidden="true"></i>
+      <span class="btn-label">Adicionar imagem</span>
+    </button>
+    <button type="button" class="btn-edit" hidden>
+      <i class="fa fa-pen" aria-hidden="true"></i>
+      <span class="btn-label">Editar</span>
+    </button>
+    <button type="button" class="btn-remove accent" hidden>
+      <i class="fa fa-trash" aria-hidden="true"></i>
+      <span class="btn-label">Remover</span>
+    </button>
+  </div>
+</div>
